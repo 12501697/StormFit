@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Criar conta — StormFit Gym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-row">
+    <div class="brand-cut">
+      <svg class="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+      <div class="brand-wordmark">
+        <div class="top">STORM<span>FIT</span></div>
+        <div class="bottom">G Y M</div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a class="nav-pill" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+        HOME
+      </a>
+      <a class="nav-pill" href="sobre.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2 20c0-3.3 3-5.5 7-5.5s7 2.2 7 5.5"/><path d="M15 14.7c3 .3 5 2.3 5 5.3"/></svg>
+        About Us
+      </a>
+      <a class="nav-pill" href="contato.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H7l-3 3V4z"/></svg>
+        Contact
+      </a>
+      <a class="nav-pill is-active" href="cadastro.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
+        Cadastro
+      </a>
+      <a class="cart-btn" href="pedidos.html" aria-label="Meus pedidos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2 3h2l2.6 12.4a2 2 0 002 1.6h8.8a2 2 0 002-1.6L21 7H5.2"/></svg>
+        <span class="count">3</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="auth-wrap">
+  <div class="auth-side">
+    <div class="content">
+      <svg width="40" height="40" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#3CFF3C"/></svg>
+      <h2>Entre para a <em>tempestade</em> StormFit</h2>
+      <p>Crie sua conta e desbloqueie vantagens exclusivas para quem treina sério.</p>
+      <ul class="perk-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Acompanhe seus pedidos em tempo real</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Cupons e promoções exclusivas por e-mail</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Checkout rápido, sem preencher tudo de novo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Programa de pontos StormClub</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div style="max-width:420px;margin:0 auto;width:100%;">
+      <h1>Criar minha conta</h1>
+      <p>Já tem cadastro? <a href="#" style="color:var(--purple-deep);font-weight:700;">Fazer login</a></p>
+
+      <form>
+        <div class="field">
+          <label for="c-nome">Nome completo</label>
+          <input id="c-nome" type="text" placeholder="Digite seu nome" required>
+        </div>
+        <div class="field">
+          <label for="c-email">E-mail</label>
+          <input id="c-email" type="email" placeholder="voce@email.com" required>
+        </div>
+        <div class="field">
+          <label for="c-cpf">CPF</label>
+          <input id="c-cpf" type="text" placeholder="000.000.000-00" required>
+        </div>
+        <div class="field">
+          <label for="c-senha">Senha</label>
+          <input id="c-senha" type="password" placeholder="Crie uma senha" required>
+        </div>
+        <div class="field">
+          <label for="c-senha2">Confirmar senha</label>
+          <input id="c-senha2" type="password" placeholder="Repita a senha" required>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" required>
+          Li e aceito os <a href="#" style="color:var(--purple-deep);">Termos de uso</a> e a <a href="#" style="color:var(--purple-deep);">Política de privacidade</a>
+        </label>
+        <button type="submit" class="btn btn-green btn-block">Criar conta</button>
+      </form>
+      <p class="switch">Ao criar sua conta você concorda em receber comunicações da StormFit Gym.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 StormFit Gym. Todos os direitos reservados.</span>
+      <span>CNPJ 00.000.000/0001-00 · Suplementos alimentares</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
